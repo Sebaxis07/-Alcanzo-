@@ -711,6 +711,7 @@ export function App() {
         <BusesScreen
           city={savedCity}
           campus={savedCampus}
+          home={config.home}
           isOnline={isOnline}
           onCheckedStops={handleCheckedStops}
         />
