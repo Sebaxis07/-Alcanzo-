@@ -1,0 +1,209 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@layer base {
+  :root {
+    --surface-canvas: #F2F4F7;
+    --surface-card: #FFFFFF;
+    --surface-muted: #E6EBF1;
+    --border-subtle: #D8DEE6;
+    --border-strong: #C5CDD8;
+    --ink-primary: #18202C;
+    --ink-secondary: #526071;
+    --accent-red: #D61F2C;
+    --accent-red-deep: #A61620;
+    --accent-red-soft: #FDECEE;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background-color: #E5E9F0;
+    color: var(--ink-primary);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Outfit', 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+}
+
+/* Tactile corporate-gamified controls */
+.btn-tactile-red {
+  background-color: #D61F2C;
+  color: #FFFFFF;
+  border: 2px solid #B51824;
+  border-bottom-width: 5px;
+  border-bottom-color: #93121C;
+  transition: transform 110ms ease, border-bottom-width 110ms ease, background-color 140ms ease, box-shadow 140ms ease;
+}
+
+.btn-tactile-red:hover:not(:disabled) {
+  background-color: #C71B28;
+}
+
+.btn-tactile-red:active:not(:disabled) {
+  transform: translateY(2px);
+  border-bottom-width: 3px;
+}
+
+.btn-tactile-red:disabled {
+  opacity: 0.48;
+  cursor: not-allowed;
+}
+
+.btn-tactile-gray {
+  background-color: #FFFFFF;
+  color: #18202C;
+  border: 2px solid #D3DAE3;
+  border-bottom-width: 5px;
+  border-bottom-color: #B8C2CF;
+  transition: transform 110ms ease, border-bottom-width 110ms ease, background-color 140ms ease, border-color 140ms ease;
+}
+
+.btn-tactile-gray:hover:not(:disabled) {
+  background-color: #F7F9FB;
+  border-color: #BAC4D1;
+}
+
+.btn-tactile-gray:active:not(:disabled) {
+  transform: translateY(2px);
+  border-bottom-width: 3px;
+}
+
+.btn-tactile-gray:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.card-tactile {
+  background-color: #FFFFFF;
+  border: 2px solid #DCE2EA;
+  border-bottom-width: 4px;
+  border-bottom-color: #C7D0DC;
+  transition: transform 120ms ease, border-color 140ms ease, background-color 140ms ease;
+}
+
+.card-tactile-interactive:hover {
+  border-color: #B9C4D2;
+  background-color: #FAFBFC;
+}
+
+.card-tactile-interactive:active {
+  transform: translateY(1px);
+  border-bottom-width: 3px;
+}
+
+.card-tactile-selected {
+  background-color: #FFF8F8;
+  border: 2px solid #D61F2C;
+  border-bottom-width: 4px;
+  border-bottom-color: #A61620;
+}
+
+@keyframes stepFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-step-in {
+  animation: stepFadeIn 220ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Custom Leaflet marker reset */
+.leaflet-container {
+  font-family: inherit;
+  z-index: 10;
+}
+
+.custom-pin-wrapper {
+  background: transparent;
+  border: none;
+}
+
+/* Dark theme overrides when .dark is active on <html> */
+html.dark body {
+  background-color: #0F141C;
+  color: #F1F5F9;
+}
+
+html.dark .bg-\[\#E5E9F0\],
+html.dark .bg-\[\#E9EDF2\] {
+  background-color: #0B0F15 !important;
+}
+
+html.dark .bg-\[\#F2F4F7\] {
+  background-color: #131922 !important;
+}
+
+html.dark .bg-white,
+html.dark .card-tactile,
+html.dark .btn-tactile-gray {
+  background-color: #1B2330 !important;
+  color: #F1F5F9 !important;
+  border-color: #2D3849 !important;
+}
+
+html.dark .card-tactile,
+html.dark .btn-tactile-gray {
+  border-bottom-color: #0D1219 !important;
+}
+
+html.dark .card-tactile-selected {
+  background-color: #2A191D !important;
+  border-color: #D61F2C !important;
+  border-bottom-color: #8F131C !important;
+}
+
+html.dark .bg-\[\#EEF1F5\],
+html.dark .bg-\[\#E6EBF1\],
+html.dark .bg-\[\#E8EDF3\],
+html.dark .bg-\[\#F8FAFC\] {
+  background-color: #242E3D !important;
+}
+
+html.dark .text-\[\#18202C\],
+html.dark .text-\[\#1B2430\] {
+  color: #F1F5F9 !important;
+}
+
+html.dark .text-\[\#526071\] {
+  color: #9AA7B8 !important;
+}
+
+html.dark .border-\[\#DCE2EA\],
+html.dark .border-\[\#D8DEE6\],
+html.dark .border-\[\#D3DAE3\],
+html.dark .border-\[\#CFD7E2\],
+html.dark .border-\[\#E6EBF1\] {
+  border-color: #2D3849 !important;
+}
+
+html.dark .bg-\[\#E6EBF1\] > .h-px,
+html.dark .bg-\[\#E6EBF1\].h-px {
+  background-color: #2D3849 !important;
+}
+
+html.dark input {
+  background-color: #1B2330 !important;
+  color: #F1F5F9 !important;
+  border-color: #344155 !important;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (max-width: 1023px) {
+  .guide-map-sheet-offset .leaflet-bottom {
+    bottom: 18px;
+  }
+}

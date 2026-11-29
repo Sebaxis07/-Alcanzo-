@@ -1,0 +1,67 @@
+Norte
+
+Arica: Av. Santa María 2190 
+inacap
+Iquique: Av. La Tirana 4310 
+inacap
+Calama: Av. Granaderos 3250 
+inacap
+Antofagasta: Edmundo Pérez Zujovic 11092 
+inacap
+Copiapó: Yumbel 650 (algunas páginas aún muestran Circunvalación 281) 
+inacap
+inacap
+La Serena: Av. Francisco de Aguirre 0389 
+inacap
+Valparaíso: Av. España 2250 
+inacap
+
+Región Metropolitana
+
+Apoquindo, Las Condes: Apoquindo 7282 
+inacap
+Maipú: Av. Américo Vespucio 974 
+inacap
+Renca: Bravo de Saravia 2980 
+inacap
+Santiago Centro: Almirante Barroso 76 
+inacap
+Santiago Sur: Av. Vicuña Mackenna 3864 
+inacap
+Ñuñoa: Brown Norte 290 
+inacap
+La Granja: Américo Vespucio 315 
+inacap
+Puente Alto: Av. Concha y Toro 2730 
+inacap
+
+Centro sur
+
+Rancagua: Av. Nelson Pereira 2519 
+inacap
+Curicó: Av. Archipiélago Juan Fernández 2010 
+inacap
+Talca: Av. San Miguel 3496 
+inacap
+Chillán: Carretera Longitudinal Sur 441 
+inacap
+Concepción y Talcahuano: Autopista Concepción Talcahuano 7421 
+inacap
+San Pedro de la Paz: Los Mañíos 3925, camino a Coronel 
+inacap
+Los Ángeles: Av. Ricardo Vicuña 825 
+inacap
+
+Sur y austral
+
+Temuco: Luis Durand 02150 
+inacap
+Valdivia: Av. Pedro Aguirre Cerda 2115, Las Ánimas 
+inacap
+Osorno: Av. René Soriano 2382 
+inacap
+Puerto Montt: Av. Padre Harter 125 
+inacap
+Coyhaique: Las Violetas 171 
+inacap
+Punta Arenas: Av. Bulnes Km 4 Norte
